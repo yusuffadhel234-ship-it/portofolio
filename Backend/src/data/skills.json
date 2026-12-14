@@ -1,0 +1,12 @@
+[
+  { "category": "Frontend", "name": "HTML & CSS", "level": 90, "icon": "html" },
+  { "category": "Frontend", "name": "JavaScript", "level": 82, "icon": "javascript" },
+  { "category": "Frontend", "name": "React", "level": 78, "icon": "react" },
+  { "category": "Backend", "name": "Node.js", "level": 76, "icon": "node" },
+  { "category": "Backend", "name": "Express.js", "level": 74, "icon": "server" },
+  { "category": "Backend", "name": "Databases", "level": 70, "icon": "database" },
+  { "category": "Tools", "name": "Git & GitHub", "level": 85, "icon": "git" },
+  { "category": "Tools", "name": "Linux", "level": 68, "icon": "linux" },
+  { "category": "Soft Skills", "name": "Problem Solving", "level": 88, "icon": "brain" },
+  { "category": "Soft Skills", "name": "Teamwork", "level": 84, "icon": "team" }
+]
