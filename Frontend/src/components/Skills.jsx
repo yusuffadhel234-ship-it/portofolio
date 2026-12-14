@@ -17,7 +17,8 @@ export default function Skills() {
         { category: "Frontend", name: "HTML & CSS", level: 90 },
         { category: "Frontend", name: "JavaScript", level: 82 },
         { category: "Backend", name: "Node.js", level: 76 },
-        { category: "Tools", name: "Git & GitHub", level: 85 }
+        { category: "Tools", name: "Git & GitHub", level: 85 },
+        { category: "Soft Skills", name: "Communication", level: 88 }
       ]))
       .finally(() => setLoading(false));
   }, []);
