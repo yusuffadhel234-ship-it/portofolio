@@ -19,7 +19,7 @@ export default function About() {
           </div>
           <p><span className="prompt">$</span> cat interests.txt</p>
           <div className="tag-list">
-            <span>Full-Stack Development</span><span>UI/UX Design</span><span>Problem Solving</span>
+            <span>Full-Stack Development</span><span>UI/UX Design</span><span>Problem Solving</span><span>Web Development</span><span>Analytics Data</span>
           </div>
           <p><span className="prompt">$</span> <span className="cursor">▌</span></p>
         </div>
