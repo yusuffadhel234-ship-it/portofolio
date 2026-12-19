@@ -34,7 +34,7 @@ export default function Contact() {
           <span className="prompt-label">&gt; initialize_connection</span>
           <h3>Tertarik bekerja<br />bersama?</h3>
           <p>Kirim pesan untuk kolaborasi, diskusi proyek, atau sekadar menyapa.</p>
-          <p className="contact-email"><span>@</span> yusuf@example.com</p>
+          <p className="contact-email"><span>@</span> yusuffadhel234@gmail.com</p>
         </div>
         <form className="contact-form" onSubmit={submit}>
           <label>
