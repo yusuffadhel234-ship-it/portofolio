@@ -8,7 +8,7 @@ export default function About() {
       <div className="terminal-window">
         <div className="terminal-bar">
           <div><span className="dot red" /><span className="dot yellow" /><span className="dot green" /></div>
-          <p>yusuf@pekalanogan: ~</p>
+          <p>yusuffadhel234@gmail.com: ~</p>
         </div>
         <div className="terminal-body">
           <p><span className="prompt">$</span> whoami</p>
