@@ -15,7 +15,7 @@ export default function About() {
           <div className="terminal-answer">
             <p>Yusuf Fadheel Syahriansyah</p>
             <p>Mahasiswa Informatics Engineering universitas muhammadiyah yogyakarta dari kab Pekalongan, Jawa Tengah.</p>
-            <p>Saya tertarik membangun pengalaman web yang elegan, cepat, dan berguna—mengubah masalah kompleks menjadi solusi digital yang mudah digunakan.</p>
+            <p>saya tertarik dengan Software Engineering dan saya focus dengan dimana UI/UX Design dan Development.</p>
           </div>
           <p><span className="prompt">$</span> cat interests.txt</p>
           <div className="tag-list">
