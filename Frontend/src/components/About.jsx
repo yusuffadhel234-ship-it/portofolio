@@ -11,7 +11,7 @@ export default function About() {
           <p>yusuffadhel234@gmail.com: ~</p>
         </div>
         <div className="terminal-body">
-          <p><span className="prompt">$</span> whoami</p>
+          <p><span className="prompt">$</span> Perkenalan singkat mengenai saya</p>
           <div className="terminal-answer">
             <p>Yusuf Fadheel Syahriansyah</p>
             <p> Hai, Perkenalkan nama saya Yusuf Fadheel Syahriansyah dan saya berasal dari Kab. Pekalongan dan saya Mahasiswa Informatic Engineering at University Muhammadiyah Yogyakrata berbidang di bagian Web. Development dan Software Engineering.</p>
