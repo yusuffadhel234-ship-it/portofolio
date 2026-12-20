@@ -4,7 +4,7 @@ export default function About() {
   const ref = useScrollReveal();
   return (
     <section className="section about-section" id="about" ref={ref}>
-      <div className="section-heading"><span>01</span><h2>About Me</h2><div /></div>
+      <div className="section-heading"><span>01</span><h2>PROFILE SAYA</h2><div /></div>
       <div className="terminal-window">
         <div className="terminal-bar">
           <div><span className="dot red" /><span className="dot yellow" /><span className="dot green" /></div>
