@@ -23,7 +23,7 @@ export default function ProfilePhoto() {
           )}
         </div>
       </div>
-      <div className="location-label"><span /> Pekalongan, Central Java</div>
+      <div className="location-label"><span /> Pekalongan, Jawa Tengah</div>
     </div>
   );
 }

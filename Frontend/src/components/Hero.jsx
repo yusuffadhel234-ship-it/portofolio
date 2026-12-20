@@ -15,7 +15,7 @@ export default function Hero() {
         <p className="hero-location"><span>⌖</span> PEKALONGAN, JAWA TENGAH</p>
         <div className="hero-actions">
           <a className="btn btn-primary" href="#projects">View Projects <span>→</span></a>
-          <a className="btn btn-secondary" href="#contact">Contact Me</a>
+          <a className="btn btn-secondary" href="#contact">Kontak Saya</a>
         </div>
         <div className="social-links" aria-label="Tautan sosial">
           <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><FiGithub /></a>
