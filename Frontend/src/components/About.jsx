@@ -17,7 +17,7 @@ export default function About() {
             <p> Hai, Perkenalkan nama saya Yusuf Fadheel Syahriansyah dan saya berasal dari Kab. Pekalongan dan saya Mahasiswa Informatic Engineering at University Muhammadiyah Yogyakrata berbidang di bagian Web. Development dan Software Engineering.</p>
             <p>saya tertarik dengan Software Engineering dan saya focus dengan dimana UI/UX Design dan Development.</p>
           </div>
-          <p><span className="prompt">$</span> cat interests.txt</p>
+          <p><span className="prompt">$</span> bidang yang saya kuasai</p>
           <div className="tag-list">
             <span>Full-Stack Development</span><span>UI/UX Design</span><span>Problem Solving</span><span>Web Development</span><span>Analytics Data</span>
           </div>
