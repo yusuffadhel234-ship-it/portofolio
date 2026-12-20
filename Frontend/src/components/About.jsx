@@ -14,8 +14,8 @@ export default function About() {
           <p><span className="prompt">$</span> Perkenalan singkat mengenai saya</p>
           <div className="terminal-answer">
             <p>Yusuf Fadheel Syahriansyah</p>
-            <p> Hai, Perkenalkan nama saya Yusuf Fadheel Syahriansyah dan saya berasal dari Kab. Pekalongan dan saya Mahasiswa Informatic Engineering at University Muhammadiyah Yogyakrata berbidang di bagian Web. Development dan Software Engineering.</p>
-            <p>saya tertarik dengan Software Engineering dan saya focus dengan dimana UI/UX Design dan Development.</p>
+            <p> Hai, Perkenalkan nama saya Yusuf Fadheel Syahriansyah dan saya berasal dari Kab. Pekalongan dan saya Mahasiswa Informatic Engineering at University Muhammadiyah Yogyakrata berbidang di bagian Web. Development, UI/UX Design dan Software Engineering.</p>
+            <p>saya tertarik dengan Software Engineering dan saya focus dengan dimana UI/UX Design dan Web.Development.</p>
           </div>
           <p><span className="prompt">$</span> bidang yang saya kuasai</p>
           <div className="tag-list">
