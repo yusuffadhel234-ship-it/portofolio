@@ -12,7 +12,7 @@ export default function Hero() {
         <div className="hero-roles">
           <TerminalTyping items={["Informatics Engineering", "Web Developer", "Problem Solver"]} />
         </div>
-        <p className="hero-location"><span>⌖</span> Pekalongan, Central Java</p>
+        <p className="hero-location"><span>⌖</span> PEKALONGAN, JAWA TENGAH</p>
         <div className="hero-actions">
           <a className="btn btn-primary" href="#projects">View Projects <span>→</span></a>
           <a className="btn btn-secondary" href="#contact">Contact Me</a>
