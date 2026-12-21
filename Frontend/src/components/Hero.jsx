@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section className="hero section" id="home">
       <motion.div className="hero-copy" initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }}>
-        <p className="hero-greeting"><span>$</span> Hello, World! I'm</p>
+        <p className="hero-greeting"><span>$</span> HALLO SEMUANYA </p>
         <h1 className="glitch" data-text="Yusuf Fadheel Syahriansyah">Yusuf Fadheel<br />Syahriansyah</h1>
         <div className="hero-roles">
           <TerminalTyping items={["Informatics Engineering", "Web Developer", "Problem Solver"]} />
